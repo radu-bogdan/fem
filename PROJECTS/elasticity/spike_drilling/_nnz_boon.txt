@@ -1,0 +1,46 @@
+
+=== N = 8, jitter = 0.25: 81 vertices, 128 triangles ===
+  C          n =     849  nnz =     55961  nnz/row   65.9  | uu     51048  ug+gu      4416  gg      497  | gamma row:  6.14 gamma cols (max 7),  27.3 u cols (max 36); gg entries beyond dist 1: 0, beyond dist 2: 0  [0.0s]
+      trig errors: sigma 4.348e-01  u 2.567e-02  gamma 1.173e-01
+      poly errors: sigma 1.768e-02  u 1.581e-03  gamma 3.305e-03
+  Boon       n =     849  nnz =     68807  nnz/row   81.0  | uu     51048  ug+gu     16560  gg     1199  | gamma row: 14.80 gamma cols (max 19), 102.2 u cols (max 144); gg entries beyond dist 1: 702, beyond dist 2: 0  [0.0s]
+      trig errors: sigma 4.336e-01  u 2.453e-02  gamma 1.168e-01
+      poly errors: sigma 1.765e-02  u 1.567e-03  gamma 3.301e-03
+  Boon+beta  n =     849  nnz =     68807  nnz/row   81.0  | uu     51048  ug+gu     16560  gg     1199  | gamma row: 14.80 gamma cols (max 19), 102.2 u cols (max 144); gg entries beyond dist 1: 702, beyond dist 2: 0  [0.0s]
+  K_uu identical in C and Boon: rel. max diff 0.0e+00
+  peak RSS so far: 0.38 GiB
+
+=== N = 16, jitter = 0.25: 289 vertices, 512 triangles ===
+  C          n =    3361  nnz =    241481  nnz/row   71.8  | uu    221544  ug+gu     18048  gg     1889  | gamma row:  6.54 gamma cols (max 7),  31.2 u cols (max 36); gg entries beyond dist 1: 0, beyond dist 2: 0  [0.0s]
+      trig errors: sigma 1.126e-01  u 6.350e-03  gamma 2.784e-02
+      poly errors: sigma 4.546e-03  u 4.009e-04  gamma 8.651e-04
+  Boon       n =    3361  nnz =    296311  nnz/row   88.2  | uu    221544  ug+gu     69936  gg     4831  | gamma row: 16.72 gamma cols (max 19), 121.0 u cols (max 144); gg entries beyond dist 1: 2942, beyond dist 2: 0  [0.0s]
+      trig errors: sigma 1.124e-01  u 6.097e-03  gamma 2.781e-02
+      poly errors: sigma 4.542e-03  u 3.973e-04  gamma 8.643e-04
+  Boon+beta  n =    3361  nnz =    296311  nnz/row   88.2  | uu    221544  ug+gu     69936  gg     4831  | gamma row: 16.72 gamma cols (max 19), 121.0 u cols (max 144); gg entries beyond dist 1: 2942, beyond dist 2: 0  [0.1s]
+  K_uu identical in C and Boon: rel. max diff 0.0e+00
+  peak RSS so far: 0.42 GiB
+
+=== N = 32, jitter = 0.25: 1089 vertices, 2048 triangles ===
+  C          n =   13377  nnz =   1002281  nnz/row   74.9  | uu    921960  ug+gu     72960  gg     7361  | gamma row:  6.76 gamma cols (max 7),  33.5 u cols (max 36); gg entries beyond dist 1: 0, beyond dist 2: 0  [0.2s]
+      trig errors: sigma 2.774e-02  u 1.648e-03  gamma 6.802e-03
+      poly errors: sigma 1.150e-03  u 1.025e-04  gamma 2.255e-04
+  Boon       n =   13377  nnz =   1228631  nnz/row   91.8  | uu    921960  ug+gu    287280  gg    19391  | gamma row: 17.81 gamma cols (max 19), 131.9 u cols (max 144); gg entries beyond dist 1: 12030, beyond dist 2: 0  [0.2s]
+      trig errors: sigma 2.772e-02  u 1.580e-03  gamma 6.802e-03
+      poly errors: sigma 1.149e-03  u 1.017e-04  gamma 2.257e-04
+  Boon+beta  n =   13377  nnz =   1228631  nnz/row   91.8  | uu    921960  ug+gu    287280  gg    19391  | gamma row: 17.81 gamma cols (max 19), 131.9 u cols (max 144); gg entries beyond dist 1: 12030, beyond dist 2: 0  [0.2s]
+  K_uu identical in C and Boon: rel. max diff 0.0e+00
+  peak RSS so far: 0.81 GiB
+
+=== N = 64, jitter = 0.25: 4225 vertices, 8192 triangles ===
+  C          n =   53377  nnz =   4082921  nnz/row   76.5  | uu   3760488  ug+gu    293376  gg    29057  | gamma row:  6.88 gamma cols (max 7),  34.7 u cols (max 36); gg entries beyond dist 1: 0, beyond dist 2: 0  [1.0s]
+      trig errors: sigma 6.968e-03  u 4.179e-04  gamma 1.702e-03
+      poly errors: sigma 2.966e-04  u 2.600e-05  gamma 5.730e-05
+  Boon       n =   53377  nnz =   5002519  nnz/row   93.7  | uu   3760488  ug+gu   1164336  gg    77695  | gamma row: 18.39 gamma cols (max 19), 137.8 u cols (max 144); gg entries beyond dist 1: 48638, beyond dist 2: 0  [1.0s]
+      trig errors: sigma 6.960e-03  u 4.004e-04  gamma 1.701e-03
+      poly errors: sigma 2.966e-04  u 2.575e-05  gamma 5.752e-05
+  Boon+beta  n =   53377  nnz =   5002519  nnz/row   93.7  | uu   3760488  ug+gu   1164336  gg    77695  | gamma row: 18.39 gamma cols (max 19), 137.8 u cols (max 144); gg entries beyond dist 1: 48638, beyond dist 2: 0  [1.0s]
+  K_uu identical in C and Boon: rel. max diff 0.0e+00
+  peak RSS so far: 2.93 GiB
+
+[32.1s]

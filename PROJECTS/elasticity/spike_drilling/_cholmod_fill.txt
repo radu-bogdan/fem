@@ -1,0 +1,21 @@
+
+=== N = 16 ===
+  C     amd   n =   3361  nnz(K) =   241481  nnz(L) =    488617  factor      4.9 ms  solve    0.2 ms  residual 1.3e-14
+  C     metis n =   3361  nnz(K) =   241481  nnz(L) =    511749  factor      6.2 ms  solve    0.2 ms  residual 1.3e-14
+  Boon  amd   n =   3361  nnz(K) =   296311  nnz(L) =    525291  factor      5.4 ms  solve    0.2 ms  residual 1.4e-14
+  Boon  metis n =   3361  nnz(K) =   296311  nnz(L) =    588069  factor      7.8 ms  solve    0.2 ms  residual 1.4e-14
+  peak RSS 0.10 GiB
+
+=== N = 32 ===
+  C     amd   n =  13377  nnz(K) =  1002281  nnz(L) =   3121142  factor     22.9 ms  solve    0.9 ms  residual 2.8e-14
+  C     metis n =  13377  nnz(K) =  1002281  nnz(L) =   3016717  factor     32.4 ms  solve    0.9 ms  residual 2.6e-14
+  Boon  amd   n =  13377  nnz(K) =  1228631  nnz(L) =   3517213  factor     27.7 ms  solve    1.0 ms  residual 2.8e-14
+  Boon  metis n =  13377  nnz(K) =  1228631  nnz(L) =   3496567  factor     41.8 ms  solve    1.0 ms  residual 2.7e-14
+  peak RSS 0.36 GiB
+
+=== N = 64 ===
+  C     amd   n =  53377  nnz(K) =  4082921  nnz(L) =  17727786  factor    118.2 ms  solve    6.3 ms  residual 6.5e-14
+  C     metis n =  53377  nnz(K) =  4082921  nnz(L) =  16606996  factor    170.7 ms  solve    6.2 ms  residual 5.8e-14
+  Boon  amd   n =  53377  nnz(K) =  5002519  nnz(L) =  22019309  factor    152.6 ms  solve    7.3 ms  residual 6.9e-14
+  Boon  metis n =  53377  nnz(K) =  5002519  nnz(L) =  18897131  factor    218.5 ms  solve    6.6 ms  residual 6.4e-14
+  peak RSS 1.53 GiB
