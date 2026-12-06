@@ -1,0 +1,10 @@
+jitter grid 8  lambda=0.1:  own:  64/64 clusters violate, max 0.74|T|   single:  64/64 clusters violate, max 0.66|T|   random:  64/64 clusters violate, max 0.74|T|
+jitter grid 8  lambda=0.3:  own:  64/64 clusters violate, max 0.58|T|   single:  64/64 clusters violate, max 0.63|T|   random:  64/64 clusters violate, max 0.70|T|
+jitter grid 8  lambda=0.5:  own:  64/64 clusters violate, max 0.41|T|   single:  64/64 clusters violate, max 0.78|T|   random:  64/64 clusters violate, max 0.63|T|
+jitter grid 8  lambda=0.7:  own:  64/64 clusters violate, max 0.25|T|   single:  64/64 clusters violate, max 0.90|T|   random:  64/64 clusters violate, max 0.78|T|
+jitter grid 8  lambda=0.9:  own:  64/64 clusters violate, max 0.08|T|   single:  64/64 clusters violate, max 1.00|T|   random:  64/64 clusters violate, max 0.92|T|
+Delaunay 60    lambda=0.1:  own:  80/80 clusters violate, max 3.09|T|   single:  80/80 clusters violate, max 2.42|T|   random:  80/80 clusters violate, max 1.55|T|
+Delaunay 60    lambda=0.3:  own:  80/80 clusters violate, max 2.40|T|   single:  80/80 clusters violate, max 2.95|T|   random:  80/80 clusters violate, max 2.62|T|
+Delaunay 60    lambda=0.5:  own:  80/80 clusters violate, max 1.72|T|   single:  80/80 clusters violate, max 3.34|T|   random:  80/80 clusters violate, max 1.65|T|
+Delaunay 60    lambda=0.7:  own:  80/80 clusters violate, max 1.03|T|   single:  80/80 clusters violate, max 3.66|T|   random:  80/80 clusters violate, max 1.43|T|
+Delaunay 60    lambda=0.9:  own:  80/80 clusters violate, max 0.34|T|   single:  80/80 clusters violate, max 3.93|T|   random:  80/80 clusters violate, max 2.88|T|

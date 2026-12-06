@@ -1,0 +1,21 @@
+right grid 8
+  no equations: max t = 0.16666666666666666
+  groups/cluster<= 1: crossing arcs  112/128  max t: constants only -0.0000, constants+moments -0.0000 | max sum w>=0: crossing arcs that can be >0: const 0, full 0
+  groups/cluster<= 4: crossing arcs   61/128  max t: constants only -0.0000, constants+moments -0.0000 | max sum w>=0: crossing arcs that can be >0: const 20, full 3
+  groups/cluster<= 8: crossing arcs   42/128  max t: constants only -0.0000, constants+moments -0.0000 | max sum w>=0: crossing arcs that can be >0: const 20, full 22
+  groups/cluster<=16: crossing arcs   27/128  max t: constants only +0.0556, constants+moments -0.0000 | max sum w>=0: crossing arcs that can be >0: const 14, full 16
+  groups/cluster<=32: crossing arcs   14/128  max t: constants only +0.1429, constants+moments +0.1429 | max sum w>=0: crossing arcs that can be >0: const 12, full 12
+jitter grid 8
+  no equations: max t = 0.16666666666666666
+  groups/cluster<= 1: crossing arcs  112/128  max t: constants only -0.0000, constants+moments -0.0000 | max sum w>=0: crossing arcs that can be >0: const 0, full 0
+  groups/cluster<= 4: crossing arcs   61/128  max t: constants only -0.0000, constants+moments -0.0000 | max sum w>=0: crossing arcs that can be >0: const 13, full 0
+  groups/cluster<= 8: crossing arcs   42/128  max t: constants only -0.0000, constants+moments -0.0000 | max sum w>=0: crossing arcs that can be >0: const 18, full 0
+  groups/cluster<=16: crossing arcs   27/128  max t: constants only +0.0338, constants+moments -0.0000 | max sum w>=0: crossing arcs that can be >0: const 16, full 8
+  groups/cluster<=32: crossing arcs   14/128  max t: constants only +0.0924, constants+moments +0.0329 | max sum w>=0: crossing arcs that can be >0: const 11, full 9
+Delaunay 60
+  no equations: max t = 0.16666666666666666
+  groups/cluster<= 1: crossing arcs  139/150  max t: constants only -0.0000, constants+moments -0.0000 | max sum w>=0: crossing arcs that can be >0: const 0, full 0
+  groups/cluster<= 4: crossing arcs   68/150  max t: constants only -0.0000, constants+moments -0.0000 | max sum w>=0: crossing arcs that can be >0: const 3, full 0
+  groups/cluster<= 8: crossing arcs   47/150  max t: constants only -0.0000, constants+moments -0.0000 | max sum w>=0: crossing arcs that can be >0: const 19, full 0
+  groups/cluster<=16: crossing arcs   27/150  max t: constants only -0.0000, constants+moments -0.0000 | max sum w>=0: crossing arcs that can be >0: const 12, full 0
+  groups/cluster<=32: crossing arcs   17/150  max t: constants only -0.0000, constants+moments -0.0000 | max sum w>=0: crossing arcs that can be >0: const 7, full 0

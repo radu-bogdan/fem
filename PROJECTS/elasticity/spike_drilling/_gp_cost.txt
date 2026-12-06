@@ -1,0 +1,19 @@
+
+=== COST jitter=0.25: system that is actually solved ===
+  N= 16 C   (P1c, ref)         joint (u, gamma): n =   3361  nnz =   241481  nnz/row  71.8
+  N= 16 B+patch d=1            displacement only: n =   3072  nnz =   592920  nnz/row 193.0   (gamma blocks: 801, largest 1)
+  N= 16 B+edge  d=1            displacement only: n =   3072  nnz =   250200  nnz/row  81.4   (gamma blocks: 801, largest 1)
+  N= 16 G-full d=1             displacement only: n =   3072  nnz =   406688  nnz/row 132.4   (gamma blocks: 125, largest 8)
+  N= 16 G-vert d=1             displacement only: n =   3072  nnz =   406688  nnz/row 132.4   (gamma blocks: 125, largest 8)
+  N= 32 C   (P1c, ref)         joint (u, gamma): n =  13377  nnz =  1002281  nnz/row  74.9
+  N= 32 B+patch d=1            displacement only: n =  12288  nnz =  2546712  nnz/row 207.3   (gamma blocks: 3137, largest 1)
+  N= 32 B+edge  d=1            displacement only: n =  12288  nnz =   982872  nnz/row  80.0   (gamma blocks: 3137, largest 1)
+  N= 32 G-full d=1             displacement only: n =  12288  nnz =  1639638  nnz/row 133.4   (gamma blocks: 495, largest 8)
+  N= 32 G-vert d=1             displacement only: n =  12288  nnz =  1639638  nnz/row 133.4   (gamma blocks: 495, largest 8)
+  N= 64 C   (P1c, ref)         joint (u, gamma): n =  53377  nnz =  4082921  nnz/row  76.5
+  N= 64 B+patch d=1            displacement only: n =  49152  nnz = 10546200  nnz/row 214.6   (gamma blocks: 12417, largest 1)
+  N= 64 B+edge  d=1            displacement only: n =  49152  nnz =  3885912  nnz/row  79.1   (gamma blocks: 12417, largest 1)
+  N= 64 G-full d=1             displacement only: n =  49152  nnz =  6531632  nnz/row 132.9   (gamma blocks: 1971, largest 8)
+  N= 64 G-vert d=1             displacement only: n =  49152  nnz =  6531632  nnz/row 132.9   (gamma blocks: 1971, largest 8)
+
+[11.2s]

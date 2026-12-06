@@ -1,0 +1,5 @@
+Part B: split of int as(q) dx over the clusters (groups), symmetric linear q, p = 1
+  right grid 8   nt= 128 clusters=  64:  max|L_def - L_pred| = 6.3e-18   sum over groups 4.2e-17   max|L_g(q;1)|/|T| = 0.333   groups violating C1: 64   max|private part|/|T| = 1.74e-01
+  jitter grid 8  nt= 128 clusters=  64:  max|L_def - L_pred| = 1.1e-17   sum over groups 9.6e-18   max|L_g(q;1)|/|T| = 0.411   groups violating C1: 64   max|private part|/|T| = 4.18e-01
+  alt grid 8     nt= 128 clusters=  64:  max|L_def - L_pred| = 1.0e-17   sum over groups 2.5e-17   max|L_g(q;1)|/|T| = 0.933   groups violating C1: 64   max|private part|/|T| = 1.09e-01
+  Delaunay 60    nt= 150 clusters=  80:  max|L_def - L_pred| = 1.2e-17   sum over groups 3.1e-17   max|L_g(q;1)|/|T| = 1.718   groups violating C1: 80   max|private part|/|T| = 1.43e+00

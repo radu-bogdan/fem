@@ -1,0 +1,43 @@
+Part C: max t with (C1) for all clusters and t <= (1 - lambda_T)/3 <= 1/3 - t  (t > 0: feasible)
+  right grid 8    groups/cluster <= 1: clusters   80, equations   192 (rank   112), unknowns c_T   128:  max t = -0.0000   -> infeasible
+  right grid 8    groups/cluster <= 2: clusters   32, equations    96 (rank    80), unknowns c_T   128:  max t = -0.0000   -> infeasible
+  right grid 8    groups/cluster <= 3: clusters   24, equations    72 (rank    58), unknowns c_T   128:  max t = -0.0000   -> infeasible
+  right grid 8    groups/cluster <= 4: clusters   17, equations    51 (rank    47), unknowns c_T   128:  max t = -0.0000   -> infeasible
+  right grid 8    groups/cluster <= 6: clusters   11, equations    33 (rank    29), unknowns c_T   128:  max t = -0.0000   -> infeasible
+  right grid 8    groups/cluster <= 8: clusters    8, equations    24 (rank    21), unknowns c_T   128:  max t = -0.0000   -> infeasible
+  right grid 16   groups/cluster <= 1: clusters  288, equations   768 (rank   480), unknowns c_T   512:  max t = -0.0000   -> infeasible
+  right grid 16   groups/cluster <= 2: clusters  128, equations   384 (rank   352), unknowns c_T   512:  max t = -0.0000   -> infeasible
+  right grid 16   groups/cluster <= 3: clusters   86, equations   258 (rank   235), unknowns c_T   512:  max t = -0.0000   -> infeasible
+  right grid 16   groups/cluster <= 4: clusters   65, equations   195 (rank   192), unknowns c_T   512:  max t = -0.0000   -> infeasible
+  right grid 16   groups/cluster <= 6: clusters   44, equations   132 (rank   127), unknowns c_T   512:  max t = -0.0000   -> infeasible
+  right grid 16   groups/cluster <= 8: clusters   33, equations    99 (rank    96), unknowns c_T   512:  max t = -0.0000   -> infeasible
+  alt grid 8      groups/cluster <= 1: clusters   76, equations   192 (rank   112), unknowns c_T   128:  max t = -0.0000   -> infeasible
+  alt grid 8      groups/cluster <= 2: clusters   32, equations    96 (rank    80), unknowns c_T   128:  max t = -0.0000   -> infeasible
+  alt grid 8      groups/cluster <= 3: clusters   24, equations    72 (rank    58), unknowns c_T   128:  max t = -0.0000   -> infeasible
+  alt grid 8      groups/cluster <= 4: clusters   17, equations    51 (rank    47), unknowns c_T   128:  max t = -0.0000   -> infeasible
+  alt grid 8      groups/cluster <= 6: clusters   11, equations    33 (rank    29), unknowns c_T   128:  max t = -0.0000   -> infeasible
+  alt grid 8      groups/cluster <= 8: clusters    8, equations    24 (rank    21), unknowns c_T   128:  max t = -0.0000   -> infeasible
+  jitter grid 8   groups/cluster <= 1: clusters   80, equations   384 (rank   112), unknowns c_T   128:  max t = -0.0000   -> infeasible
+  jitter grid 8   groups/cluster <= 2: clusters   32, equations   192 (rank    80), unknowns c_T   128:  max t = -0.0000   -> infeasible
+  jitter grid 8   groups/cluster <= 3: clusters   24, equations   144 (rank    72), unknowns c_T   128:  max t = -0.0000   -> infeasible
+  jitter grid 8   groups/cluster <= 4: clusters   17, equations   102 (rank    61), unknowns c_T   128:  max t = -0.0000   -> infeasible
+  jitter grid 8   groups/cluster <= 6: clusters   11, equations    66 (rank    50), unknowns c_T   128:  max t = -0.0000   -> infeasible
+  jitter grid 8   groups/cluster <= 8: clusters    8, equations    48 (rank    42), unknowns c_T   128:  max t = -0.0000   -> infeasible
+  jitter grid 16  groups/cluster <= 1: clusters  288, equations  1536 (rank   480), unknowns c_T   512:  max t = -0.0000   -> infeasible
+  jitter grid 16  groups/cluster <= 2: clusters  128, equations   768 (rank   352), unknowns c_T   512:  max t = -0.0000   -> infeasible
+  jitter grid 16  groups/cluster <= 3: clusters   86, equations   516 (rank   310), unknowns c_T   512:  max t = -0.0000   -> infeasible
+  jitter grid 16  groups/cluster <= 4: clusters   65, equations   390 (rank   272), unknowns c_T   512:  max t = -0.0000   -> infeasible
+  jitter grid 16  groups/cluster <= 6: clusters   44, equations   264 (rank   227), unknowns c_T   512:  max t = -0.0000   -> infeasible
+  jitter grid 16  groups/cluster <= 8: clusters   33, equations   198 (rank   189), unknowns c_T   512:  max t = -0.0000   -> infeasible
+  Delaunay 60     groups/cluster <= 1: clusters   91, equations   474 (rank   139), unknowns c_T   150:  max t = -0.0000   -> infeasible
+  Delaunay 60     groups/cluster <= 2: clusters   43, equations   255 (rank   101), unknowns c_T   150:  max t = -0.0000   -> infeasible
+  Delaunay 60     groups/cluster <= 3: clusters   32, equations   189 (rank    83), unknowns c_T   150:  max t = -0.0000   -> infeasible
+  Delaunay 60     groups/cluster <= 4: clusters   23, equations   138 (rank    68), unknowns c_T   150:  max t = -0.0000   -> infeasible
+  Delaunay 60     groups/cluster <= 6: clusters   17, equations   102 (rank    54), unknowns c_T   150:  max t = -0.0000   -> infeasible
+  Delaunay 60     groups/cluster <= 8: clusters   11, equations    66 (rank    47), unknowns c_T   150:  max t = -0.0000   -> infeasible
+  Delaunay 200    groups/cluster <= 1: clusters  259, equations  1431 (rank   439), unknowns c_T   458:  max t = -0.0000   -> infeasible
+  Delaunay 200    groups/cluster <= 2: clusters  129, equations   771 (rank   321), unknowns c_T   458:  max t = -0.0000   -> infeasible
+  Delaunay 200    groups/cluster <= 3: clusters   90, equations   537 (rank   277), unknowns c_T   458:  max t = -0.0000   -> infeasible
+  Delaunay 200    groups/cluster <= 4: clusters   68, equations   408 (rank   237), unknowns c_T   458:  max t = -0.0000   -> infeasible
+  Delaunay 200    groups/cluster <= 6: clusters   47, equations   276 (rank   190), unknowns c_T   458:  max t = -0.0000   -> infeasible
+  Delaunay 200    groups/cluster <= 8: clusters   38, equations   225 (rank   175), unknowns c_T   458:  max t = -0.0000   -> infeasible
