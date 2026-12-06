@@ -1,0 +1,30 @@
+
+=== KERNEL PROBE (P1+, 2l, no penalty) ===
+ jitter=0.0: lambda_1=-6.2e-13  gamma(v): mean 1, std 2.1e-12;  gamma(m_T)/gamma(v) = -0.3333
+   R_loc u0 : mean -0.3333 std 6.21e-13  -> penalty residual rms 0.000
+   R_patch u0: mean -0.0452 std 1.88e-02  -> penalty residual rms 0.289
+ jitter=0.25: lambda_1=2.9e-12  gamma(v): mean 1, std 7.1e-12;  gamma(m_T)/gamma(v) = -0.3333
+   R_loc u0 : mean -0.3333 std 2.23e-12  -> penalty residual rms 0.000
+   R_patch u0: mean -0.0471 std 2.64e-02  -> penalty residual rms 0.287
+   P1+ with AS rule 2l : lambda_1=-6.18e-13  lambda_2=2.89e-02
+   P1+ with AS rule 4  : lambda_1=2.30e-12  lambda_2=2.06e-02
+
+=== STABILITY  jitter=0.0:  sqrt(lambda_1), sqrt(lambda_2) of (K+S) x = lambda N x ===
+variant                   N=4               N=8               N=16              N=32            
+C   (P1c, ref)            1.38e+00 1.38e+00  1.36e+00 1.36e+00  1.36e+00 1.36e+00  1.35e+00 1.35e+00
+B   (P1+, pinned)         5.60e-07 3.39e-01  0.00e+00 1.70e-01  1.01e-06 8.50e-02  1.14e-07 4.25e-02
+B+loc   d=1               0.00e+00 3.39e-01  0.00e+00 1.70e-01  0.00e+00 8.50e-02  0.00e+00 4.25e-02
+B+patch d=0.1             2.06e-01 3.87e-01  2.16e-01 2.69e-01  2.21e-01 2.33e-01  2.23e-01 2.25e-01
+B+patch d=1               4.66e-01 5.39e-01  4.90e-01 4.98e-01  4.95e-01 4.95e-01  4.95e-01 4.95e-01
+B+patch d=10              6.06e-01 6.43e-01  6.25e-01 6.26e-01  6.26e-01 6.26e-01  6.26e-01 6.26e-01
+
+=== STABILITY  jitter=0.25:  sqrt(lambda_1), sqrt(lambda_2) of (K+S) x = lambda N x ===
+variant                   N=4               N=8               N=16              N=32            
+C   (P1c, ref)            1.37e+00 1.37e+00  1.35e+00 1.35e+00  1.34e+00 1.34e+00  1.34e+00 1.34e+00
+B   (P1+, pinned)         8.70e-07 3.27e-01  1.70e-06 1.63e-01  2.95e-06 8.27e-02  0.00e+00 4.10e-02
+B+loc   d=1               0.00e+00 3.27e-01  0.00e+00 1.63e-01  0.00e+00 8.27e-02  0.00e+00 4.10e-02
+B+patch d=0.1             2.01e-01 3.79e-01  2.13e-01 2.62e-01  2.21e-01 2.32e-01  2.22e-01 2.24e-01
+B+patch d=1               4.55e-01 5.38e-01  4.80e-01 4.86e-01  4.78e-01 4.87e-01  4.90e-01 4.94e-01
+B+patch d=10              5.92e-01 6.42e-01  6.10e-01 6.18e-01  6.07e-01 6.16e-01  6.17e-01 6.32e-01
+
+[81.5s]

@@ -1,0 +1,18 @@
+
+=== RATES  solution=trig  jitter=0.0 ===
+  B+edge  d=1            err(fin) sig 7.54e-03 u 3.65e-04 g 9.84e-03 | rates [1.88 2.00 1.15 | gi -0.64] [1.91 2.01 1.52 | gi 1.12] [1.92 2.01 1.80 | gi 1.64]
+  B+edge  d=10           err(fin) sig 7.95e-03 u 3.64e-04 g 3.34e-03 | rates [1.96 2.00 1.89 | gi -0.06] [1.94 2.00 1.85 | gi 1.49] [1.87 2.00 1.82 | gi 1.71]
+
+=== RATES  solution=poly  jitter=0.0 ===
+  B+edge  d=1            err(fin) sig 3.38e-04 u 2.24e-05 g 4.78e-04 | rates [1.96 2.04 1.68 | gi 0.25] [1.95 2.02 1.76 | gi 1.27] [1.82 2.01 1.85 | gi 1.64]
+  B+edge  d=10           err(fin) sig 3.85e-04 u 2.23e-05 g 2.75e-04 | rates [2.00 2.01 1.74 | gi 0.40] [1.93 2.00 1.73 | gi 1.38] [1.70 2.00 1.75 | gi 1.64]
+
+=== RATES  solution=trig  jitter=0.25 ===
+  B+edge  d=1            err(fin) sig 8.86e-03 u 4.19e-04 g 1.01e-02 | rates [1.83 2.03 1.34 | gi -0.40] [1.94 1.96 1.60 | gi 1.30] [1.89 1.99 1.84 | gi 1.70]
+  B+edge  d=10           err(fin) sig 9.82e-03 u 4.18e-04 g 4.20e-03 | rates [1.88 2.02 1.87 | gi 0.18] [1.94 1.95 1.86 | gi 1.59] [1.79 1.98 1.75 | gi 1.64]
+
+=== RATES  solution=poly  jitter=0.25 ===
+  B+edge  d=1            err(fin) sig 4.06e-04 u 2.60e-05 g 4.43e-04 | rates [1.95 2.03 1.79 | gi 0.66] [1.94 1.99 1.75 | gi 1.45] [1.73 1.98 1.92 | gi 1.63]
+  B+edge  d=10           err(fin) sig 5.02e-04 u 2.60e-05 g 2.78e-04 | rates [1.97 1.99 1.84 | gi 0.75] [1.88 1.97 1.64 | gi 1.47] [1.53 1.98 1.74 | gi 1.52]
+
+[139.0s]
