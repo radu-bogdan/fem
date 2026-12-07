@@ -1,0 +1,20 @@
+
+=== CFL (jitter 0.25): dt_max = 2/sqrt(lambda_max(M_u^-1 S)) ===
+  N=  8 C              lambda_max = 3.7585e+04  dt_max = 1.0316e-02  dt_max/h = 0.0825
+  N=  8 G-full d=0.1   lambda_max = 3.7579e+04  dt_max = 1.0317e-02  dt_max/h = 0.0825
+  N=  8 G-full d=1     lambda_max = 3.7581e+04  dt_max = 1.0317e-02  dt_max/h = 0.0825
+  N=  8 G-full d=10    lambda_max = 3.7583e+04  dt_max = 1.0317e-02  dt_max/h = 0.0825
+  N= 16 C              lambda_max = 5.2685e+05  dt_max = 2.7554e-03  dt_max/h = 0.0441
+  N= 16 G-full d=0.1   lambda_max = 5.2685e+05  dt_max = 2.7554e-03  dt_max/h = 0.0441
+  N= 16 G-full d=1     lambda_max = 5.2685e+05  dt_max = 2.7554e-03  dt_max/h = 0.0441
+  N= 16 G-full d=10    lambda_max = 5.2685e+05  dt_max = 2.7554e-03  dt_max/h = 0.0441
+  N= 32 C              lambda_max = 1.6121e+06  dt_max = 1.5752e-03  dt_max/h = 0.0504
+  N= 32 G-full d=0.1   lambda_max = 1.6121e+06  dt_max = 1.5752e-03  dt_max/h = 0.0504
+  N= 32 G-full d=1     lambda_max = 1.6121e+06  dt_max = 1.5752e-03  dt_max/h = 0.0504
+  N= 32 G-full d=10    lambda_max = 1.6121e+06  dt_max = 1.5752e-03  dt_max/h = 0.0504
+  N= 64 C              lambda_max = 1.9450e+07  dt_max = 4.5349e-04  dt_max/h = 0.0290
+  N= 64 G-full d=0.1   lambda_max = 1.9450e+07  dt_max = 4.5349e-04  dt_max/h = 0.0290
+  N= 64 G-full d=1     lambda_max = 1.9450e+07  dt_max = 4.5349e-04  dt_max/h = 0.0290
+  N= 64 G-full d=10    lambda_max = 1.9450e+07  dt_max = 4.5349e-04  dt_max/h = 0.0290
+
+[14.2s]

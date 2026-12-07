@@ -1,0 +1,13 @@
+
+=== COST per application of S (median of 30, single process), jitter 0.25 ===
+  N= 16 C              factored S:   0.18 ms  (K_uu nnz 221544, K_ug nnz 34968)  M_u^-1: 0.01 ms  | K_gg: n 289, cond 15.5, Jacobi-scaled cond 4.0; LU nnz 15066;  with Jacobi-CG (tol 1e-10, cold/warm start its 22/0): 0.18 ms
+  N= 16 G-full d=1     factored S:   0.22 ms  (K_uu nnz 221544, K_ug nnz 71892)  M_u^-1: 0.01 ms  | assembled S_u: nnz 406688, 0.19 ms; rotation blocks 125, largest 8
+  N= 32 C              factored S:   0.88 ms  (K_uu nnz 921960, K_ug nnz 143640)  M_u^-1: 0.02 ms  | K_gg: n 1089, cond 16.2, Jacobi-scaled cond 4.0; LU nnz 101302;  with Jacobi-CG (tol 1e-10, cold/warm start its 22/0): 0.83 ms
+  N= 32 G-full d=1     factored S:   1.29 ms  (K_uu nnz 921960, K_ug nnz 297300)  M_u^-1: 0.02 ms  | assembled S_u: nnz 1639638, 0.92 ms; rotation blocks 495, largest 8
+  N= 64 C              factored S:   4.39 ms  (K_uu nnz 3760488, K_ug nnz 582168)  M_u^-1: 0.09 ms  | K_gg: n 4225, cond 16.3, Jacobi-scaled cond 4.0; LU nnz 706530;  with Jacobi-CG (tol 1e-10, cold/warm start its 22/0): 3.87 ms
+  N= 64 G-full d=1     factored S:   4.81 ms  (K_uu nnz 3760488, K_ug nnz 1208916)  M_u^-1: 0.08 ms  | assembled S_u: nnz 6531632, 4.41 ms; rotation blocks 1971, largest 8
+  N=128 C              factored S:  18.09 ms  (K_uu nnz 15188328, K_ug nnz 2343960)  M_u^-1: 0.33 ms  | K_gg: n 16641, cond 16.1, Jacobi-scaled cond 4.0; LU nnz 4755616;  with Jacobi-CG (tol 1e-10, cold/warm start its 22/0): 13.13 ms
+  N=128 G-full d=1     factored S:  15.25 ms  (K_uu nnz 15188328, K_ug nnz 4875348)  M_u^-1: 0.31 ms  | assembled S_u: nnz 26048886, 12.39 ms; rotation blocks 7867, largest 8
+  peak RSS 3.55 GiB
+
+[99.8s]

@@ -1,0 +1,14 @@
+
+=== CFL jit: dt_max = 2/sqrt(lambda_max(M_u^-1 S)); bound from K_uu; dt_max/h_min ===
+  N=  8 nt=   128 h_min=0.0750  dt_max/h_min  C: 0.13753  P1+ d=0.1: 0.13754  P1+ d=1: 0.13754  P1+ d=10: 0.13753  K_uu bound: 0.13752
+  N= 16 nt=   512 h_min=0.0335  dt_max/h_min  C: 0.08220  P1+ d=0.1: 0.08220  P1+ d=1: 0.08220  P1+ d=10: 0.08220  K_uu bound: 0.08220
+  N= 32 nt=  2048 h_min=0.0159  dt_max/h_min  C: 0.09891  P1+ d=0.1: 0.09891  P1+ d=1: 0.09891  P1+ d=10: 0.09891  K_uu bound: 0.09891
+  N= 64 nt=  8192 h_min=0.0079  dt_max/h_min  C: 0.05739  P1+ d=0.1: 0.05739  P1+ d=1: 0.05739  P1+ d=10: 0.05739  K_uu bound: 0.05739
+
+=== CFL gmsh: dt_max = 2/sqrt(lambda_max(M_u^-1 S)); bound from K_uu; dt_max/h_min ===
+  N=  8 nt=   162 h_min=0.0851  dt_max/h_min  C: 0.12966  P1+ d=0.1: 0.12967  P1+ d=1: 0.12967  P1+ d=10: 0.12966  K_uu bound: 0.12966
+  N= 16 nt=   608 h_min=0.0439  dt_max/h_min  C: 0.13060  P1+ d=0.1: 0.13061  P1+ d=1: 0.13060  P1+ d=10: 0.13059  K_uu bound: 0.13058
+  N= 32 nt=  2398 h_min=0.0224  dt_max/h_min  C: 0.14062  P1+ d=0.1: 0.14063  P1+ d=1: 0.14063  P1+ d=10: 0.14063  K_uu bound: 0.14062
+  N= 64 nt=  9502 h_min=0.0110  dt_max/h_min  C: 0.13449  P1+ d=0.1: 0.13457  P1+ d=1: 0.13456  P1+ d=10: 0.13453  K_uu bound: 0.13449
+
+[31.1s]

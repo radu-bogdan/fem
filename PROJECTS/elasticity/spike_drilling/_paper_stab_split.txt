@@ -1,0 +1,44 @@
+
+=== jit ===
+  N=  4 nt=   32  identity rel.err 3.7e-16  |q(eta*)| 2.7e-16  beta_ETH 0.7809 0.8596
+      d=0.1: gamma_G min 0.1849 1% 0.1851 med 0.3844
+      d=1: gamma_G min 0.3400 1% 0.3409 med 0.5726
+      d=10: gamma_G min 0.3843 1% 0.3854 med 0.5987
+      s_G(eta*)/|eta*|^2 min 0.427; tris/group 3-5, owned 3-4  [0.0s]
+  N=  8 nt=  128  identity rel.err 0.0e+00  |q(eta*)| 5.4e-16  beta_ETH 0.7269 0.7669
+      d=0.1: gamma_G min 0.1680 1% 0.1685 med 0.3469
+      d=1: gamma_G min 0.2805 1% 0.2817 med 0.5178
+      d=10: gamma_G min 0.3095 1% 0.3104 med 0.5395
+      s_G(eta*)/|eta*|^2 min 0.353; tris/group 3-5, owned 2-3  [0.1s]
+  N= 16 nt=  512  identity rel.err 1.7e-15  |q(eta*)| 1.1e-15  beta_ETH 0.7091 0.7203
+      d=0.1: gamma_G min 0.1695 1% 0.1702 med 0.3594
+      d=1: gamma_G min 0.2917 1% 0.3113 med 0.5204
+      d=10: gamma_G min 0.3193 1% 0.3459 med 0.5396
+      s_G(eta*)/|eta*|^2 min 0.350; tris/group 3-5, owned 2-3  [0.4s]
+  N= 32 nt= 2048  identity rel.err nan  |q(eta*)| 2.2e-15  beta_ETH 0.7064 0.7089
+      d=0.1: gamma_G min 0.1627 1% 0.1701 med 0.3501
+      d=1: gamma_G min 0.2938 1% 0.3173 med 0.5063
+      d=10: gamma_G min 0.3216 1% 0.3448 med 0.5238
+      s_G(eta*)/|eta*|^2 min 0.330; tris/group 3-5, owned 2-3  [5.5s]
+
+=== gmsh ===
+  N=  4 nt=   42  identity rel.err 7.3e-16  |q(eta*)| 3.1e-16  beta_ETH 0.8689 0.8755
+      d=0.1: gamma_G min 0.2400 1% 0.2487 med 0.4195
+      d=1: gamma_G min 0.3571 1% 0.3714 med 0.6057
+      d=10: gamma_G min 0.3788 1% 0.3937 med 0.6323
+      s_G(eta*)/|eta*|^2 min 0.927; tris/group 5-6, owned 3-5  [0.1s]
+  N=  8 nt=  162  identity rel.err 0.0e+00  |q(eta*)| 6.1e-16  beta_ETH 0.8136 0.8529
+      d=0.1: gamma_G min 0.1703 1% 0.1736 med 0.3594
+      d=1: gamma_G min 0.3193 1% 0.3245 med 0.5386
+      d=10: gamma_G min 0.3631 1% 0.3661 med 0.5576
+      s_G(eta*)/|eta*|^2 min 0.358; tris/group 4-6, owned 2-4  [0.1s]
+  N= 16 nt=  608  identity rel.err 1.9e-16  |q(eta*)| 1.2e-15  beta_ETH 0.8561 0.8619
+      d=0.1: gamma_G min 0.1727 1% 0.1799 med 0.3744
+      d=1: gamma_G min 0.2212 1% 0.3216 med 0.5350
+      d=10: gamma_G min 0.2273 1% 0.3348 med 0.5598
+      s_G(eta*)/|eta*|^2 min 0.363; tris/group 3-7, owned 2-4  [0.5s]
+  N= 32 nt= 2398  identity rel.err nan  |q(eta*)| 2.4e-15  beta_ETH 0.8553 0.8584
+      d=0.1: gamma_G min 0.1680 1% 0.1825 med 0.3612
+      d=1: gamma_G min 0.2212 1% 0.2514 med 0.5079
+      d=10: gamma_G min 0.2273 1% 0.2597 med 0.5295
+      s_G(eta*)/|eta*|^2 min 0.349; tris/group 4-8, owned 2-4  [8.2s]

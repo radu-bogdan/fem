@@ -1,0 +1,35 @@
+
+=== COST per leapfrog step (median of 200 steps), single process; work = nonzeros applied per step / number of displacement unknowns ===
+  jit N= 32 nt=  2048 nu=12288
+      P1+ assembled :    0.83 ms  work  133.4  rotation blocks <= 8
+      P1+ factored  :    0.95 ms  work  125.0  
+      C-LU          :    0.94 ms  work  106.7  
+      C-CG          :    1.32 ms  work  129.3  CG its median 16 (max 17)
+  jit N= 64 nt=  8192 nu=49152
+      P1+ assembled :    3.55 ms  work  132.9  rotation blocks <= 8
+      P1+ factored  :    3.64 ms  work  127.3  
+      C-LU          :    3.43 ms  work  114.6  
+      C-CG          :    3.94 ms  work  127.1  CG its median 14 (max 14)
+  jit N=128 nt= 32768 nu=196608
+      P1+ assembled :   14.06 ms  work  132.5  rotation blocks <= 8
+      P1+ factored  :   15.72 ms  work  128.4  
+      C-LU          :   15.27 ms  work  125.3  
+      C-CG          :   14.67 ms  work  126.1  CG its median 13 (max 13)
+  gmsh N= 32 nt=  2398 nu=14388
+      P1+ assembled :    1.23 ms  work  166.8  rotation blocks <= 11
+      P1+ factored  :    1.02 ms  work  126.6  
+      C-LU          :    0.91 ms  work  108.4  
+      C-CG          :    1.30 ms  work  130.2  CG its median 16 (max 17)
+  gmsh N= 64 nt=  9502 nu=57012
+      P1+ assembled :    5.14 ms  work  170.7  rotation blocks <= 12
+      P1+ factored  :    4.18 ms  work  128.2  
+      C-LU          :    3.84 ms  work  116.7  
+      C-CG          :    4.40 ms  work  129.4  CG its median 15 (max 16)
+  gmsh N=128 nt= 37968 nu=227808
+      P1+ assembled :   20.01 ms  work  171.2  rotation blocks <= 12
+      P1+ factored  :   15.98 ms  work  129.1  
+      C-LU          :   15.93 ms  work  127.7  
+      C-CG          :   15.79 ms  work  128.2  CG its median 14 (max 14)
+  peak RSS 11.16 GiB
+
+[1238.0s]

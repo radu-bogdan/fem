@@ -1,0 +1,6 @@
+
+=== ENERGY (N=32, jitter 0.25, F = 0, 4000 steps at 0.95 dt_max) ===
+  C              dt = 1.496e-03  E0 = 2.114314e+01  max |E - E0|/E0 = 5.21e-15  (max |u| at end 8.29e-01)
+  G-full d=1     dt = 1.496e-03  E0 = 2.114108e+01  max |E - E0|/E0 = 6.05e-15  (max |u| at end 8.32e-01)
+
+[10.4s]
