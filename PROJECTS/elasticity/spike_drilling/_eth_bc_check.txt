@@ -1,0 +1,17 @@
+beta_free = (A5) (no boundary condition); beta_0 = H^1_0 velocity, mean-free pressure (BCGG12); two smallest values each
+
+=== jit ===
+  N=  4 nt=   32 as generated bad=2  beta_free 0.7809 0.8596   beta_0 7.717e-09 0.0000  [0.0s]
+  N=  4 nt=   32 bad flipped  bad=0  beta_free 0.7817 0.8626   beta_0 3.650e-01 0.3760  [0.0s]
+  N=  8 nt=  128 as generated bad=2  beta_free 0.7269 0.7669   beta_0 0.000e+00 0.0000  [0.0s]
+  N=  8 nt=  128 bad flipped  bad=0  beta_free 0.7269 0.7669   beta_0 3.216e-01 0.3425  [0.1s]
+  N= 16 nt=  512 as generated bad=2  beta_free 0.7091 0.7203   beta_0 0.000e+00 0.0000  [0.3s]
+  N= 16 nt=  512 bad flipped  bad=0  beta_free 0.7091 0.7203   beta_0 3.179e-01 0.3569  [0.8s]
+  N= 32 nt= 2048 as generated bad=2  beta_free 0.7064 0.7089   beta_0 0.000e+00 0.0000  [10.9s]
+  N= 32 nt= 2048 bad flipped  bad=0  beta_free 0.7064 0.7089   beta_0 3.330e-01 0.3704  [21.8s]
+
+=== gmsh ===
+  N=  4 nt=   42 as generated bad=0  beta_free 0.8689 0.8755   beta_0 4.530e-01 0.4538  [0.0s]
+  N=  8 nt=  162 as generated bad=0  beta_free 0.8136 0.8529   beta_0 4.467e-01 0.4473  [0.1s]
+  N= 16 nt=  608 as generated bad=0  beta_free 0.8561 0.8619   beta_0 4.424e-01 0.4429  [0.5s]
+  N= 32 nt= 2398 as generated bad=0  beta_free 0.8553 0.8584   beta_0 4.398e-01 0.4401  [13.9s]
